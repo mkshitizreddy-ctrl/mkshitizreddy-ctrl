@@ -8,7 +8,7 @@ I train machine learning models, then test whether the result is real. I'm looki
 
 ### [Explainable pneumonia classification](https://github.com/mkshitizreddy-ctrl/multimodal-xai-diagnostic)
 
-A chest X-ray classifier that scores 0.998 AUROC, and an audit showing why that number alone proves little: the size of the image file reaches 0.980 by itself. Includes Grad-CAM, occlusion tests, 147 tests in CI and a [live demo](https://multimodal-xai-diagnostic-yhqvbbhkejld2b6jodcvh2.streamlit.app/). Solo project.
+A chest X-ray classifier that scores 0.998 AUROC, and an audit showing why that number alone proves little: the size of the image file reaches 0.980 by itself. Includes Grad-CAM, occlusion tests, 147 tests in CI and a [live demo](https://multimodal-xai-diagnostic-yhqvbbhkejld2b6jodcvh2.streamlit.app/). Solo project. If the demo is asleep, press its wake-up button and give it a minute.
 
 <a href="https://github.com/mkshitizreddy-ctrl/multimodal-xai-diagnostic"><img src="assets/pneumonia.svg" alt="Test AUROC. DenseNet-121 on the X-ray: 0.998. 18 image-file features only: 0.986. File size only: 0.980." width="100%"></a>
 
