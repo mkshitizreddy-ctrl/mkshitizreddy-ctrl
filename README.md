@@ -43,5 +43,5 @@ A 2D game that teaches Python: you open each floor of a tower by answering quest
 | **Languages** | Python, Java |
 | **Machine learning** | PyTorch, scikit-learn, XGBoost, CNNs, transfer learning |
 | **Evaluation** | leakage-safe splits, bootstrap intervals, significance tests, Grad-CAM, SHAP |
-| **Generative AI** | LLM APIs, retrieval-augmented generation, embeddings |
+| **Generative AI** | LLM APIs, prompt engineering |
 | **Tools** | Git, GitHub Actions, Streamlit, NumPy, pandas |
