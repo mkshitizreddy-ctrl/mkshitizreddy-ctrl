@@ -1,16 +1,16 @@
 <img src="assets/banner.svg" alt="M. Kshitiz Reddy. Machine learning, computer vision, explainable AI. M.Tech AI at Bennett University, B.Tech AI and ML from VIT." width="100%">
 
-I train machine learning models, then test whether the result is real. I'm looking for **ML, AI or software engineering internships in 2027** (2028 batch).
+I train machine learning models, then test whether the result is real. I'm looking for **ML and AI internships in 2027** (2028 batch).
 
 [LinkedIn](https://www.linkedin.com/in/mkshitizreddy) · [mkshitizreddy@gmail.com](mailto:mkshitizreddy@gmail.com)
 
 ## Projects
 
-### [Explainable pneumonia classification](https://github.com/mkshitizreddy-ctrl/multimodal-xai-diagnostic)
+### [Can you trust a near-perfect pneumonia classifier?](https://github.com/mkshitizreddy-ctrl/multimodal-xai-diagnostic)
 
-A chest X-ray classifier that scores 0.998 AUROC, and an audit showing why that number alone proves little: the size of the image file reaches 0.980 by itself. Includes Grad-CAM, occlusion tests, 147 tests in CI and a [live demo](https://multimodal-xai-diagnostic-yhqvbbhkejld2b6jodcvh2.streamlit.app/). Solo project. If the demo is asleep, press its wake-up button and give it a minute.
+A chest X-ray model that scores 0.997 AUROC on its own test set and 0.652 at another hospital (averages of three runs). The size of the image file alone reaches 0.980, so the first number proved little. I then repaired part of the drop. Includes Grad-CAM, 245 tests in CI and a [live demo](https://multimodal-xai-diagnostic-yhqvbbhkejld2b6jodcvh2.streamlit.app/). Solo project. If the demo is asleep, press its wake-up button and give it a minute.
 
-<a href="https://github.com/mkshitizreddy-ctrl/multimodal-xai-diagnostic"><img src="assets/pneumonia.svg" alt="Test AUROC. DenseNet-121 on the X-ray: 0.998. 18 image-file features only: 0.986. File size only: 0.980." width="100%"></a>
+<a href="https://github.com/mkshitizreddy-ctrl/multimodal-xai-diagnostic"><img src="assets/pneumonia.svg" alt="AUROC. Model on its own test set: 0.997. Model at another hospital: 0.652. File size only, own test set: 0.980." width="100%"></a>
 
 `PyTorch` `DenseNet-121` `Grad-CAM` `Streamlit` `Hugging Face Hub`
 
